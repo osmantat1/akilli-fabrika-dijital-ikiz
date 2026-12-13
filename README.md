@@ -8,7 +8,8 @@ arıza simülasyonu hattı yavaşlatır, kuyruk biriktirir.
 > Ekrandaki sayılar tarayıcıdaki simülasyon modelinden gelir; gerçek bir fabrikaya ya da canlı
 > veriye bağlı değildir.
 
-**Canlı site:** https://fabrika.osmantat.com.tr
+**Canlı site (AWS Amplify):** https://osman-tat.amplify.app/  
+**Yedek:** https://fabrika.osmantat.com.tr
 
 ## Özellikler
 - Gerçekçi fabrika salonu ve makineler: Blender'da modellendi, ortam kapatma (AO) pişirildi, GLB olarak yüklenir
