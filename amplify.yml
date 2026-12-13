@@ -1,0 +1,25 @@
+version: 1
+frontend:
+  phases:
+    preBuild:
+      commands:
+        - npm ci
+    build:
+      commands:
+        - STATIC_EXPORT=1 npm run build
+  artifacts:
+    baseDirectory: out
+    files:
+      - "**/*"
+  cache:
+    paths:
+      - node_modules/**/*
+  customHeaders:
+    - pattern: "/fabrika/**"
+      headers:
+        - key: Cache-Control
+          value: "public, max-age=604800, stale-while-revalidate=86400"
+    - pattern: "/yukleme/**"
+      headers:
+        - key: Cache-Control
+          value: "public, max-age=604800, stale-while-revalidate=86400"
