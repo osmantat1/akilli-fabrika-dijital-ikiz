@@ -1,0 +1,7 @@
+services:
+  app:
+    build: .
+    container_name: akilli-fabrika
+    ports:
+      - "127.0.0.1:3600:3000"
+    restart: unless-stopped

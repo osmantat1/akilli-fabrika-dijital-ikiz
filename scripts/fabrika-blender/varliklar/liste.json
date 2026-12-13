@@ -1,0 +1,58 @@
+[
+ {
+  "kimlik": "blue_metal_plate",
+  "harita": "Rough",
+  "dosya": "blue_metal_plate_Rough_1k.png",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/blue_metal_plate/blue_metal_plate_rough_1k.png",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/blue_metal_plate"
+ },
+ {
+  "kimlik": "blue_metal_plate",
+  "harita": "nor_gl",
+  "dosya": "blue_metal_plate_nor_gl_1k.png",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/Textures/png/1k/blue_metal_plate/blue_metal_plate_nor_gl_1k.png",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/blue_metal_plate"
+ },
+ {
+  "kimlik": "smooth_concrete_floor",
+  "harita": "Diffuse",
+  "dosya": "smooth_concrete_floor_Diffuse_2k.jpg",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_diff_2k.jpg",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/smooth_concrete_floor"
+ },
+ {
+  "kimlik": "smooth_concrete_floor",
+  "harita": "Rough",
+  "dosya": "smooth_concrete_floor_Rough_2k.jpg",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_rough_2k.jpg",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/smooth_concrete_floor"
+ },
+ {
+  "kimlik": "smooth_concrete_floor",
+  "harita": "nor_gl",
+  "dosya": "smooth_concrete_floor_nor_gl_2k.jpg",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/Textures/jpg/2k/smooth_concrete_floor/smooth_concrete_floor_nor_gl_2k.jpg",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/smooth_concrete_floor"
+ },
+ {
+  "kimlik": "machine_shop_02",
+  "harita": "hdri",
+  "dosya": "machine_shop_02_2k.hdr",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/2k/machine_shop_02_2k.hdr",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/machine_shop_02"
+ },
+ {
+  "kimlik": "machine_shop_02",
+  "harita": "hdri",
+  "dosya": "machine_shop_02_1k.hdr",
+  "kaynak": "https://dl.polyhaven.org/file/ph-assets/HDRIs/hdr/1k/machine_shop_02_1k.hdr",
+  "lisans": "CC0 1.0",
+  "sayfa": "https://polyhaven.com/a/machine_shop_02"
+ }
+]

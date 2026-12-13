@@ -1,0 +1,16 @@
+node_modules/
+.next/
+out/
+*.tsbuildinfo
+next-env.d.ts
+.env*
+# Blender kaynak dokuları varlik_indir.py ile yeniden indirilir
+scripts/fabrika-blender/varliklar/*
+!scripts/fabrika-blender/varliklar/liste.json
+scripts/fabrika-blender/cikti/
+*.blend1
+
+# Blender çalışma dosyaları (betiklerle yeniden üretilir)
+*.blend
+__pycache__/
+*.pyc

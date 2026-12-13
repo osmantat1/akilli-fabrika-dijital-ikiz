@@ -1,0 +1,35 @@
+@import "tailwindcss";
+
+:root {
+  --marka-navy: #0a2540;
+  --marka-blue: #1b63c9;
+  --marka-slate: #5b6b82;
+  --marka-gold: #e79b1a;
+  --marka-cream: #f7f9fc;
+  --marka-paper: #ffffff;
+
+  --background: var(--marka-navy);
+  --foreground: var(--marka-paper);
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-marka-navy: var(--marka-navy);
+  --color-marka-blue: var(--marka-blue);
+  --color-marka-slate: var(--marka-slate);
+  --color-marka-gold: var(--marka-gold);
+  --color-marka-cream: var(--marka-cream);
+  --color-marka-paper: var(--marka-paper);
+
+  --font-sans: var(--font-inter), ui-sans-serif, system-ui, sans-serif;
+  --font-display: var(--font-sora), ui-sans-serif, system-ui, sans-serif;
+  --font-mono: var(--font-jetbrains-mono), monospace;
+}
+
+body {
+  background-color: var(--background);
+  color: var(--foreground);
+  font-family: var(--font-sans);
+  overflow: hidden;
+}
